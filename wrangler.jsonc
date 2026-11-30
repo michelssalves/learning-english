@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "learning-english",
+  "account_id": "d567a29c06e82be173f5ac0bfada3720",
+  "compatibility_date": "2026-10-27",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  "observability": { "enabled": false }
+}
